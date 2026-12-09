@@ -39,8 +39,8 @@ Technically hard parts: keeping exact source offsets through quote and whitespac
 3. **Cross-clause contradiction and retraction guard.** Detect later clauses that retract, negate or conflict with earlier ones (two different deadlines, fixed price versus time and materials, "haven't decided if we're even doing Android") and demote both sides. Checked against a conflict test corpus. For the user: no stale or contradicted requirement slips into the brief as Confirmed.
 
 ## Links (fill in after publishing)
-- Live product: TBD
-- Public repository: TBD
+- Live product: https://harsh07032004.github.io/briefready/
+- Public repository: https://github.com/harsh07032004/briefready
 - Round 2 PDF (Drive, Anyone with the link, Viewer): TBD
 
 ## Credits and AI disclosure
