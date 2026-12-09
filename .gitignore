@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+BriefReady_Luna_Pack/
+ui-*.png
+viewport-check-output.html
+BriefReady_Project.zip
